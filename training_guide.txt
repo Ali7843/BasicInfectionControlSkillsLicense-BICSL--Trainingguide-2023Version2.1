@@ -1,0 +1,275 @@
+General Directorate of Infection Prevention and
+Control in Healthcare Facilities
+
+(GDIPC)
+
+Basic Infection Control Skills License (BICSL)
+Trainer’s Guidelines
+2023
+
+Version 2.1
+
+In the name of ALLAH, Most Gracious,
+Most Merciful
+
+ii| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+General Director's Message
+It is a great pleasure for me to present the Basic Infection Control Skills License
+(BICSL) Trainer’s Guidelines- Second edition (2023), which includes the updates
+of Basic Infection Control License Program (BICSL) requirements.
+The GDIPC team work continuously for updating and improving the quality of
+BICSL program which cannot be achieved without the support of infection
+control staff at all levels.
+The updates in this version focused mainly on the change in the process of
+certification of BICSL trainers at different levels to include both theoretical exam
+and practical evaluations to achieve competency for all of the BICSL
+components. In addition to, extend the validity of BICSL certificates for both
+trainers and health care workers for 2 years.
+I hope that this updated version distributed to all health sectors including the
+private sector to be the base for BICSL Program and that we work together to
+achieve high-quality basic infection control training through highly qualified
+BICSL trainers.
+
+Dr. Khalid H. Al Enazi
+Director-General,
+General Directorate of Infection Prevention & Control
+Ministry of Health
+Kingdom of Saudi Arabia
+
+iii| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+Contributors:
+Mr. Abdullah M. Almoaddi
+
+Dr. Hanan M. Hathout
+
+aalmoaddi@moh.gov.sa
+
+hanan.hathout@med.menofia.edu.eg
+
+Ms. Abrar Mutlaq
+
+Dr. Sameh Tawfeeq
+
+AbMutlaq@moh.gov.sa
+
+samehtawfeeq@moh.gov.sa
+
+Mr. Muteb M. AlSaedi
+
+Ms. Ghazail Albeshi
+
+Muteb@windowslive.com
+
+gmalbeshi@moh.gov.sa
+
+Ms. Tagreed A. Alsager
+gmalbeshi@moh.gov.sa
+
+Ms. Ashwaq Altehini
+Aaltehini@moh.gov.sa
+
+Ms. Nouf Nass
+nnass@moh.gov.sa
+
+Approved by:
+Dr. Khalid H. Alenazi
+KAI-Enazi@moh.gov.sa
+
+iv| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+Table of Contents
+INTRODUCTION: ............................................................................................ 9
+
+AIM OF THE PROGRAM: .............................................................................9
+ROLES AND RESPONSIBILITIES OF THE BICSL PROGRAM: (NEW) ........................ 9
+
+1- ROLES OF THE GENERAL DIRECTORATE OF INFECTION PREVENTION AND
+CONTROL – (BICSL TEAM OF GDIPC): ..................................................9
+2- ROLES OF INFECTION & PREVENTION DEPARTMENT IN REGIONAL HEALTH
+DIRECTORATE (RHDS)- (BICSL SUPERVISORS AT RHDS): ........................10
+3- ROLES OF INFECTION & CONTROL DEPARTMENT IN HEALTH CLUSTERS (HCS) (BICSL COORDINATORS AT HCS):........................................................10
+4- ROLES OF THE INFECTION PREVENTION AND CONTROL DEPARTMENT OF
+HEALTH FACILITIES (BICSL TRAINERS IN HEALTH CARE FACILITIES): ............10
+ELEMENTS OF THE PROGRAM: ..................................................................11
+TYPES OF BICSL PROGRAM CERTIFICATES: ..................................................11
+1.
+2.
+
+Trainer certificate ............................................................................................................. 11
+Trainee Certificate: ........................................................................................................... 12
+
+MINIMUM NUMBER OF BICSL TRAINERS IN EACH HEALTH CARE FACILITIES &
+MEDICAL CITIES: ...............................................................................12
+REQUIREMENTS FOR BICSL TRAINER CERTIFICATION: ...................................12
+CERTIFICATION PROCESS OF BICSL TRAINERS AT DIFFERENT LEVELS: (NEW) .... 13
+
+1. REGISTRATION PROCESS FOR THEORETICAL EXAM: ..................................13
+2. SHARING THE RESULTS OF THEORETICAL EXAM .......................................14
+3. PROCESS OF PRACTICAL EVALUATION ....................................................14
+TRAINING GUIDE FOR BICSL TRAINER: (UP DATED) ............................................. 15
+
+A. GENERAL REQUIREMENTS FOR BICSL TRAINER: .....................................15
+B. INTRODUCTION TO THE PROGRAM: ......................................................15
+C. EXPLAIN AND DEMONSTRATE THE BICSL COMPONENTS: .........................15
+1234567-
+
+Hand Hygiene (HH) ........................................................................................................... 15
+Personal Protective Equipment (PPE) ............................................................................... 15
+Spill Kit .............................................................................................................................. 16
+Needle Stick Injury (NSI) ................................................................................................... 16
+Transmission-Based Precautions: ..................................................................................... 16
+Fit Test .............................................................................................................................. 16
+Powered Air Purifying Respirator (PAPR): ........................................................................ 17
+
+COMPONENTS OF BICSL PROGRAM ............................................................. 17
+5| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+A. HAND HYGIENE (HH): .......................................................................17
+i. Definition of Hand Hygiene: ............................................................................................. 17
+ii. HH types: .......................................................................................................................... 17
+iii. Indications for Hand hygiene:........................................................................................... 19
+-
+
+Five Moments of Hand Hygiene (see Figure 2): .......................................................................... 19
+Other Opportunities for Hand Hygiene: ...................................................................................... 21
+
+iv. HH technique and duration: ............................................................................................. 22
+Alcohol-based hand rubs:............................................................................................................ 22
+Hand Washing with the soap and water: .................................................................................... 24
+
+B. PERSONAL PROTECTIVE EQUIPMENT (PPE). ..........................................26
+i.
+ii.
+
+Definition of Personal Protective Equipment (PPE): ......................................................... 26
+Type of PPE Used in Healthcare Setting ........................................................................... 26
+a. Gowns: ........................................................................................................................................ 26
+b. Face/Surgical Mask ...................................................................................................................... 26
+c. Filtering Face piece Respirators .................................................................................................. 27
+d. Goggles/Face shields: .................................................................................................................. 29
+e. Gloves: ......................................................................................................................................... 29
+
+iii.
+iv.
+v.
+vi.
+
+How-to put-on PPE: .......................................................................................................... 31
+How to disposal of PPE: .................................................................................................... 34
+“Contaminated” and “Clean” Areas of PPE: ..................................................................... 35
+Where to Remove PPE ...................................................................................................... 39
+
+C. SPILL KIT (UP DATED) .............................................................................39
+LEARNING OBJECTIVES: ............................................................................39
+i.
+ii.
+iii.
+iv.
+
+Causes of Biological Spills in Health Care Setting: ............................................................ 40
+Types of Spill Kits: ............................................................................................................. 40
+Components of biological spill kits: .................................................................................. 40
+Process of spills management: ......................................................................................... 40
+
+D. NEEDLE STICK INJURY (NSI) ................................................................43
+LEARNING OBJECTIVES: ............................................................................43
+i.
+ii.
+iii.
+iv.
+
+What is needle stick injury and possible causes in health care setting? .......................... 43
+Causes of needle stick and sharp injuries: ........................................................................ 43
+Measures for management of NSI.................................................................................... 43
+Recommended Practices for safe injection:...................................................................... 45
+
+E. TRANSMISSION BASED PRECAUTIONS: ...................................................46
+LEARNING OBJECTIVES: ............................................................................46
+i. Transmission based precautions ...................................................................................... 47
+ii. Types of transmission Based precautions:........................................................................ 47
+iii. The Difference between transmission-based precautions: .............................................. 47
+
+F. RESPIRATOR FIT TEST (UP DATED) ............................................................51
+LEARNING OBJECTIVES: ............................................................................51
+i.
+ii.
+iii.
+iv.
+
+Types of fit test: ................................................................................................................ 51
+Indication of fit testing: .................................................................................................... 52
+General Instructions for the trainers: ............................................................................... 52
+Types of Fit tests: .............................................................................................................. 54
+1. Qualitative Respirator Fit Test:.................................................................................................... 54
+2. Quantitative Respirator Fit Test: ................................................................................................. 58
+
+6| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+G. POWERED AIR PURIFYING RESPIRATOR (PAPR) .....................................59
+LEARNING OBJECTIVES: ............................................................................59
+i. What is PAPR and indications of use? .............................................................................. 59
+ii. Each PAPR includes: .......................................................................................................... 59
+iii. Instructions for using PAPR: ............................................................................................. 60
+1. Before use, confirm that: - .......................................................................................................... 60
+2. How to do Airflow check: ............................................................................................................ 61
+3. Donning (putting on) the PAPR and in-use procedure ................................................................ 62
+4. Doffing (taking off) the PAPR ...................................................................................................... 62
+5. Cleaning and disinfection ............................................................................................................ 62
+6. Storage ........................................................................................................................................ 63
+7. Change of HEPA filter: ................................................................................................................. 63
+8. Sequence for putting on personal protective equipment (PPE) & PAPR: ................................... 64
+9. Sequence for Remove Personal Protective Equipment (PPE) &PAPR ......................................... 64
+
+REFERENCES:................................................................................................ 65
+APPENDIX 1: BICSL TRAINING – PRACTICAL EVALUATION TOOL (ENGLISH &
+ARABIC) (UP DATED)........................................................................................... 67
+A.
+
+ARABIC VERSION ...............................................................................67
+A. ENGLISH VERSION. ............................................................................69
+APPENDIX 2: SELF-ASSESSMENT BICSL TRAINING VIRTUAL AUDIT TOOL
+(SA2022A) (UP DATED) ....................................................................................... 71
+A.
+B.
+
+ARABIC VERSION ...............................................................................71
+ENGLISH VERSION. ............................................................................75
+
+APPENDIX 3: FIT TEST MEDICAL ASSESSMENT FORM ................................... 79
+APPENDIX 4: CONTACT ISOLATION SIGN (UP DATED) ......................................... 80
+APPENDIX 5: CONTACT ISOLATION TRANSPORTATION CARD ....................... 81
+APPENDIX 6: DROPLET ISOLATION SIGN (UP DATED) .......................................... 82
+APPENDIX 7: DROPLET ISOLATION TRANSPORTATION CARD........................ 83
+APPENDIX 8: AIRBORNE ISOLATION SIGN (UP DATED) ........................................ 84
+APPENDIX 9: AIRBORNE ISOLATION TRANSPORTATION CARD ..................... 85
+APPENDIX 10: FIT TEST FORM ...................................................................... 86
+APPENDIX 11: USER INSTRUCTION FOR USE OF PORTACOUNT MODEL 8048 87
+A.
+
+IDENTIFYING PARTS ...........................................................................87
+B. CONNECT THE PARTS OF THE EQUIPMENT CORRECTLY..............................89
+1. PERFORM THE DAILY CHECK ................................................................91
+2. ENTER THE DATA OF THE TESTED PERSON AND RESPIRATOR ......................92
+7| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+3. PREPARING THE RESPIRATOR BY FIXING METAL PROBE ON THE FACE MASK ..92
+4. PERFORM REAL TIME FIT CHECK TO CHECK SEAL OF MASK IN REAL TIME. ...93
+5. PERFORMING FACE MASK FIT TESTING: ................................................93
+APPENDIX 12: USER INSTRUCTION FOR USE OF ACCUFIT9000™ QUANTITATIVE
+RESPIRATOR FIT TESTER ............................................................................... 95
+APPENDIX 13: INSTRUCTION OF PAPR USE ................................................... 97
+
+8| Basic Infection Control Skills License (BICSL) - Trainer’s Guideline - 2023 – Version 2.0
+
+Introduction:
+BICSL stands for Basic Infection Control Skills License. It is a mandatory program providing basic
+skills in infection control for health practitioners to be applied at health care facilities to reduce
+the risk of transmission of infection and to create a safe working environment for the health
+workers, patients and visitors.
+The program is a mandatory for the following categories of healthcare workers:
+1. All health care workers who are assigned to work on hajj duty.
+2. All health care workers who have direct or indirect contact with the patients in hospitals.
+3. All health care workers who have direct or indirect contact with patients with confirmed or
+(Content truncated due to size limit. Use page ranges or line ranges to read remaining content)

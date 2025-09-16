@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BICSL Learning Module - Basic Infection Control Skills License</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(45deg, #2E8B57, #32CD32);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .header h1 {
+            color: #2E8B57;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        /* Dashboard Styles */
+        .dashboard {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .progress-overview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .progress-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .progress-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .progress-card h3 {
+            font-size: 2rem;
+            margin-bottom: 5px;
+        }
+
+        .progress-card p {
+            opacity: 0.9;
+        }
+
+        /* Badge Gallery Styles */
+        .badge-gallery {
+            margin-top: 25px;
+        }
+
+        .badge-gallery h3 {
+            color: #2E8B57;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .badges-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+        }
+
+        .badge {
+            background: white;
+            border-radius: 50%;
+            width: 100px;
+            height: 100px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .badge.earned {
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .badge.locked {
+            background: #f0f0f0;
+            color: #999;
+        }
+
+        .badge:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .badge-icon {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .badge-name {
+            font-size: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* Learning Modules Styles */
+        .learning-modules {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .module-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border-left: 5px solid #2E8B57;
+        }
+
+        .module-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .module-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .module-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(45deg, #2E8B57, #32CD32);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+        }
+
+        .module-title {
+            color: #2E8B57;
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+
+        .module-content {
+            margin-bottom: 20px;
+        }
+
+        .module-content h4 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .module-content ul {
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .module-content li {
+            margin-bottom: 5px;
+        }
+
+        .module-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: linear-gradient(45deg, #2E8B57, #32CD32);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(46, 139, 87, 0.3);
+        }
+
+        .btn-secondary {
+            background: #f8f9fa;
+            color: #333;
+            border: 2px solid #dee2e6;
+        }
+
+        .btn-secondary:hover {
+            background: #e9ecef;
+            transform: translateY(-2px);
+        }
+
+        .btn-quiz {
+            background: linear-gradient(45deg, #FF6B6B, #FF8E53);
+            color: white;
+        }
+
+        .btn-quiz:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+        }
+
+        /* Assessment Center Styles */
+        .assessment-center {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .assessment-center h2 {
+            color: #2E8B57;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .assessment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .assessment-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .assessment-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .assessment-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            margin: 0 auto 15px;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 600px;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: #000;
+        }
+
+        /* Quiz Styles */
+        .quiz-question {
+            margin-bottom: 20px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .quiz-options {
+            list-style: none;
+            padding: 0;
+        }
+
+        .quiz-options li {
+            margin: 10px 0;
+            padding: 10px;
+            background: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .quiz-options li:hover {
+            background: #e9ecef;
+        }
+
+        .quiz-options li.selected {
+            background: #2E8B57;
+            color: white;
+        }
+
+        /* Certificate Styles */
+        .certificate {
+            background: white;
+            border: 10px solid #2E8B57;
+            border-radius: 15px;
+            padding: 40px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .certificate h2 {
+            color: #2E8B57;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .certificate-content {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .certificate-signature {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .learning-modules {
+                grid-template-columns: 1fr;
+            }
+
+            .progress-overview {
+                grid-template-columns: 1fr;
+            }
+
+            .badges-container {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .badge {
+                width: 80px;
+                height: 80px;
+            }
+        }
+
+        /* Animation Classes */
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .badge-earned-animation {
+            animation: badgeEarned 1s ease-in-out;
+        }
+
+        @keyframes badgeEarned {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.3) rotate(10deg); }
+            100% { transform: scale(1.05); }
+        }
+
+        /* Progress Bar */
+        .progress-bar {
+            width: 100%;
+            height: 20px;
+            background: #e9ecef;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(45deg, #2E8B57, #32CD32);
+            border-radius: 10px;
+            transition: width 0.5s ease;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header fade-in">
+            <div class="logo">
+                <div class="logo-icon">🏥</div>
+                <div>
+                    <h1>BICSL Learning Module</h1>
+                    <p>Basic Infection Control Skills License - Ministry of Health, Saudi Arabia</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Section -->
+        <section class="dashboard fade-in">
+            <div class="progress-overview">
+                <div class="progress-card">
+                    <h3 id="completedModules">0</h3>
+                    <p>Modules Completed</p>
+                </div>
+                <div class="progress-card">
+                    <h3 id="earnedBadges">0</h3>
+                    <p>Badges Earned</p>
+                </div>
+                <div class="progress-card">
+                    <h3 id="overallProgress">0%</h3>
+                    <p>Overall Progress</p>
+                </div>
+            </div>
+
+            <div class="badge-gallery">
+                <h3>🏆 Badge Collection</h3>
+                <div class="badges-container">
+                    <div class="badge locked" data-badge="foundation" title="Hand Hygiene Foundation">
+                        <div class="badge-icon">🧼</div>
+                        <div class="badge-name">Foundation</div>
+                    </div>
+                    <div class="badge locked" data-badge="safety" title="PPE Safety Expert">
+                        <div class="badge-icon">🛡️</div>
+                        <div class="badge-name">Safety</div>
+                    </div>
+                    <div class="badge locked" data-badge="emergency" title="Spill Response">
+                        <div class="badge-icon">🚨</div>
+                        <div class="badge-name">Emergency</div>
+                    </div>
+                    <div class="badge locked" data-badge="protocol" title="NSI Protocol">
+                        <div class="badge-icon">💉</div>
+                        <div class="badge-name">Protocol</div>
+                    </div>
+                    <div class="badge locked" data-badge="isolation" title="Isolation Expert">
+                        <div class="badge-icon">🔒</div>
+                        <div class="badge-name">Isolation</div>
+                    </div>
+                    <div class="badge locked" data-badge="certification" title="Fit Test Certified">
+                        <div class="badge-icon">✅</div>
+                        <div class="badge-name">Certified</div>
+                    </div>
+                    <div class="badge locked" data-badge="advanced" title="PAPR Advanced">
+                        <div class="badge-icon">🎭</div>
+                        <div class="badge-name">Advanced</div>
+                    </div>
+                    <div class="badge locked" data-badge="master" title="BICSL Master">
+                        <div class="badge-icon">👑</div>
+                        <div class="badge-name">Master</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Modules Section -->
+        <section class="learning-modules">
+            <!-- Module 1: Hand Hygiene -->
+            <div class="module-card fade-in" data-module="1">
+                <div class="module-header">
+                    <div class="module-icon">🧼</div>
+                    <div class="module-title">Hand Hygiene (HH)</div>
+                </div>
+                <div class="module-content">
+                    <h4>Learning Objectives:</h4>
+                    <ul>
+                        <li>Understand the definition and importance of hand hygiene</li>
+                        <li>Learn the five moments of hand hygiene</li>
+                        <li>Master proper hand washing and sanitizing techniques</li>
+                        <li>Identify when to use alcohol-based hand rubs vs soap and water</li>
+                    </ul>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%" data-progress="1"></div>
+                    </div>
+                </div>
+                <div class="module-actions">
+                    <button class="btn btn-primary" onclick="startModule(1)">Start Learning</button>
+                    <button class="btn btn-quiz" onclick="startQuiz(1)">Take Quiz</button>
+                    <button class="btn btn-secondary" onclick="viewCertificate(1)">View Certificate</button>
+                </div>
+            </div>
+
+            <!-- Module 2: Personal Protective Equipment -->
+            <div class="module-card fade-in" data-module="2">
+                <div class="module-header">
+                    <div class="module-icon">🛡️</div>
+                    <div class="module-title">Personal Protective Equipment (PPE)</div>
+                </div>
+                <div class="module-content">
+                    <h4>Learning Objectives:</h4>
+                    <ul>
+                        <li>Identify different types of PPE used in healthcare</li>
+                        <li>Learn proper donning and doffing procedures</li>
+                        <li>Understand contaminated vs clean areas of PPE</li>
+                        <li>Master safe disposal techniques</li>
+                    </ul>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%" data-progress="2"></div>
+                    </div>
+                </div>
+                <div class="module-actions">
+                    <button class="btn btn-primary" onclick="startModule(2)">Start Learning</button>
+                    <button class="btn btn-quiz" onclick="startQuiz(2)">Take Quiz</button>
+                    <button class="btn btn-secondary" onclick="viewCertificate(2)">View Certificate</button>
+                </div>
+            </div>
+
+            <!-- Module 3: Spill Kit -->
+            <div class="module-card fade-in" data-module="3">
+                <div class="module-header">
+                    <div class="module-icon">🚨</div>
+                    <div class="module-title">Spill Kit Management</div>
+                </div>
+                <div class="module-content">
+                    <h4>Learning Objectives:</h4>
+                    <ul>
+                        <li>Understand causes of biological spills in healthcare</li>
+                        <li>Learn different types of spill kits and their components</li>
+                        <li>Master the spill management process</li>
+                        <li>Practice emergency response procedures</li>
+                    </ul>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%" data-progress="3"></div>
+                    </div>
+                </div>
+                <div class="module-actions">
+                    <button class="btn btn-primary" onclick="startModule(3)">Start Learning</button>
+                    <button class="btn btn-quiz" onclick="startQuiz(3)">Take Quiz</button>
+                    <button class="btn btn-secondary" onclick="viewCertificate(3)">View Certificate</button>
+                </div>
+            </div>
+
+            <!-- Module 4: Needle Stick Injury -->
+            <div class="module-card fade-in" data-module="4">
+                <div class="module-header">
+                    <div class="module-icon">💉</div>
+                    <div class="module-title">Needle Stick Injury (NSI)</div>
+                </div>
+                <div class="module-content">
+                    <h4>Learning Objectives:</h4>
+                    <ul>
+                        <li>Understand needle stick injury causes and prevention</li>
+                        <li>Learn immediate response measures for NSI</li>
+                        <li>Master safe injection practices</li>
+                        <li>Understand reporting and follow-up procedures</li>
+                    </ul>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%" data-progress="4"></div>
+                    </div>
+                </div>
+                <div class="module-actions">
+                    <button class="btn btn-primary" onclick="startModule(4)">Start Learning</button>
+                    <button class="btn btn-quiz" onclick="startQuiz(4)">Take Quiz</button>
+                    <button class="btn btn-secondary" onclick="viewCertificate(4)">View Certificate</button>
+                </div>
+            </div>
+
+            <!-- Module 5: Transmission-Based Precautions -->
+            <div class="module-card fade-in" data-module="5">
+                <div class="module-header">
+                    <div class="module-icon">🔒</div>
+                    <div class="module-title">Transmission-Based Precautions</div>
+                </div>
+                <div class="module-content">
+                    <h4>Learning Objectives:</h4>
+                    <ul>
+                        <li>Understand different types of transmission-based precautions</li>
+                        <li>Learn contact, droplet, and airborne isolation procedures</li>
+                        <li>Master patient transportation protocols</li>
+                        <li>Understand isolation signage and communication</li>
+                    </ul>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%" data-progress="5"></div>
+                    </div>
+                </div>
+                <div class="module-actions">
+                    <button class="btn btn-primary" onclick="startModule(5)">Start Learning</button>
+                    <button class="btn btn-quiz" onclick="startQuiz(5)">Take Quiz</button>
+                    <button class="btn btn-secondary" onclick="viewCertificate(5)">View Certificate</button>
+                </div>
+            </div>
+
+            <!-- Module 6: Respirator Fit Testing -->
+            <div class="module-card fade-in" data-module="6">
+                <div class="module-header">
+                    <div class="module-icon">✅</div>
+                    <div class="module-title">Respirator Fit Testing</div>
+                </div>
+                <div class="module-content">
+                    <h4>Learning Objectives:</h4>
+                    <ul>
+                        <li>Understand types of fit tests (qualitative vs quantitative)</li>
+                        <li>Learn fit testing indications and procedures</li>
+                        <li>Master equipment operation and safety protocols</li>
+                        <li>Understand medical assessment requirements</li>
+                    </ul>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%" data-progress="6"></div>
+                    </div>
+                </div>
+                <div class="module-actions">
+                    <button class="btn btn-primary" onclick="startModule(6)">Start Learning</button>
+                    <button class="btn btn-quiz" onclick="startQuiz(6)">Take Quiz</button>
+                    <button class="btn btn-secondary" onclick="viewCertificate(6)">View Certificate</button>
+                </div>
+            </div>
+
+            <!-- Module 7: PAPR -->
+            <div class="module-card fade-in" data-module="7">
+                <div class="module-header">
+                    <div class="module-icon">🎭</div>
+                    <div class="module-title">Powered Air Purifying Respirator (PAPR)</div>
+                </div>
+                <div class="module-content">
+                    <h4>Learning Objectives:</h4>
+                    <ul>
+                        <li>Understand PAPR components and indications for use</li>
+                        <li>Learn proper donning and doffing procedures</li>
+                        <li>Master airflow checks and maintenance</li>
+                        <li>Understand cleaning, disinfection, and storage protocols</li>
+                    </ul>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 0%" data-progress="7"></div>
+                    </div>
+                </div>
+                <div class="module-actions">
+                    <button class="btn btn-primary" onclick="startModule(7)">Start Learning</button>
+                    <button class="btn btn-quiz" onclick="startQuiz(7)">Take Quiz</button>
+                    <button class="btn btn-secondary" onclick="viewCertificate(7)">View Certificate</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Assessment Center -->
+        <section class="assessment-center fade-in">
+            <h2>🎯 Assessment Center</h2>
+            <div class="assessment-grid">
+                <div class="assessment-card">
+                    <div class="assessment-icon">📝</div>
+                    <h3>Module Quizzes</h3>
+                    <p>Test your knowledge with interactive quizzes for each module</p>
+                    <button class="btn btn-primary" onclick="showAllQuizzes()">View All Quizzes</button>
+                </div>
+                <div class="assessment-card">
+                    <div class="assessment-icon">🎮</div>
+                    <h3>Practical Simulations</h3>
+                    <p>Practice skills with interactive simulations and scenarios</p>
+                    <button class="btn btn-primary" onclick="startSimulation()">Start Simulation</button>
+                </div>
+                <div class="assessment-card">
+                    <div class="assessment-icon">🏆</div>
+                    <h3>Final Certification</h3>
+                    <p>Complete the comprehensive BICSL certification exam</p>
+                    <button class="btn btn-primary" onclick="startFinalExam()">Take Final Exam</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal for Module Content -->
+    <div id="moduleModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- Modal for Quiz -->
+    <div id="quizModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeQuizModal()">&times;</span>
+            <div id="quizContent"></div>
+        </div>
+    </div>
+
+    <!-- Modal for Certificate -->
+    <div id="certificateModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCertificateModal()">&times;</span>
+            <div id="certificateContent"></div>
+        </div>
+    </div>
+
+    <script>
+        // Global variables
+        let moduleProgress = {
+            1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0
+        };
+        let earnedBadges = [];
+        let quizScores = {};
+
+        // Module content data
+        const moduleContent = {
+            1: {
+                title: "Hand Hygiene (HH)",
+                content: `
+                    <h2>🧼 Hand Hygiene Module</h2>
+                    <h3>Definition of Hand Hygiene</h3>
+                    <p>Hand hygiene is the most important measure to prevent healthcare-associated infections and the spread of antimicrobial resistance.</p>
+                    
+                    <h3>Five Moments of Hand Hygiene</h3>
+                    <ol>
+                        <li><strong>Before touching a patient</strong> - Protect the patient from harmful germs on your hands</li>
+                        <li><strong>Before clean/aseptic procedures</strong> - Protect the patient from harmful germs, including their own</li>
+                        <li><strong>After body fluid exposure/risk</strong> - Protect yourself and the healthcare environment from harmful patient germs</li>
+                        <li><strong>After touching a patient</strong> - Protect yourself and the healthcare environment from harmful patient germs</li>
+                        <li><strong>After touching patient surroundings</strong> - Protect yourself and the healthcare environment from harmful patient germs</li>
+                    </ol>
+                    
+                    <h3>Hand Hygiene Techniques</h3>
+                    <h4>Alcohol-based Hand Rub (20-30 seconds)</h4>
+                    <ol>
+                        <li>Apply product to palm of one hand</li>
+                        <li>Rub hands together covering all surfaces</li>
+                        <li>Continue until hands are dry</li>
+                    </ol>
+                    
+                    <h4>Handwashing with Soap and Water (40-60 seconds)</h4>
+                    <ol>
+                        <li>Wet hands with water</li>
+                        <li>Apply enough soap to cover all hand surfaces</li>
+                        <li>Rub hands palm to palm</li>
+                        <li>Right palm over left dorsum with interlaced fingers and vice versa</li>
+                        <li>Palm to palm with fingers interlaced</li>
+                        <li>Backs of fingers to opposing palms with fingers interlocked</li>
+                        <li>Rotational rubbing of left thumb clasped in right palm and vice versa</li>
+                        <li>Rotational rubbing, backwards and forwards with clasped fingers of right hand in left palm and vice versa</li>
+                        <li>Rinse hands with water</li>
+                        <li>Dry thoroughly with a single use towel</li>
+                        <li>Use towel to turn off faucet</li>
+                    </ol>
+                    
+                    <button class="btn btn-primary" onclick="completeModule(1)">Mark as Complete</button>
+                `
+            },
+            2: {
+                title: "Personal Protective Equipment (PPE)",
+                content: `
+                    <h2>🛡️ Personal Protective Equipment Module</h2>
+                    <h3>Definition of PPE</h3>
+                    <p>Personal Protective Equipment (PPE) refers to wearable equipment designed to protect healthcare workers from exposure to or contact with infectious agents.</p>
+                    
+                    <h3>Types of PPE in Healthcare</h3>
+                    <ul>
+                        <li><strong>Gowns:</strong> Protect skin and clothing from contamination</li>
+                        <li><strong>Face/Surgical Masks:</strong> Protect nose and mouth from droplets</li>
+                        <li><strong>Respirators (N95/FFP2):</strong> Filter airborne particles</li>
+                        <li><strong>Goggles/Face Shields:</strong> Protect eyes and face from splashes</li>
+                        <li><strong>Gloves:</strong> Protect hands from contamination</li>
+                    </ul>
+                    
+                    <h3>Proper Donning (Putting On) Sequence</h3>
+                    <ol>
+                        <li>Perform hand hygiene</li>
+                        <li>Put on gown</li>
+                        <li>Put on mask or respirator</li>
+                        <li>Put on eye protection</li>
+                        <li>Put on gloves</li>
+                    </ol>
+                    
+                    <h3>Proper Doffing (Taking Off) Sequence</h3>
+                    <ol>
+                        <li>Remove gloves</li>
+                        <li>Perform hand hygiene</li>
+                        <li>Remove gown</li>
+                        <li>Perform hand hygiene</li>
+                        <li>Remove eye protection</li>
+                        <li>Remove mask/respirator</li>
+                        <li>Perform hand hygiene</li>
+                    </ol>
+                    
+                    <h3>Contaminated vs Clean Areas</h3>
+                    <p><strong>Contaminated areas:</strong> Front of gown, front and sides of mask/respirator, outer surface of goggles, outer surface of gloves</p>
+                    <p><strong>Clean areas:</strong> Inside of gown, ties/straps of mask/respirator, inside of goggles, inside of gloves</p>
+                    
+                    <button class="btn btn-primary" onclick="completeModule(2)">Mark as Complete</button>
+                `
+            },
+            3: {
+                title: "Spill Kit Management",
+                content: `
+                    <h2>🚨 Spill Kit Management Module</h2>
+                    <h3>Causes of Biological Spills</h3>
+                    <ul>
+                        <li>Laboratory accidents</li>
+                        <li>Transportation incidents</li>
+                        <li>Equipment malfunction</li>
+                        <li>Human error</li>
+                        <li>Container breakage</li>
+                    </ul>
+                    
+                    <h3>Types of Spill Kits</h3>
+                    <ul>
+                        <li><strong>Small spill kit:</strong> For spills less than 10ml</li>
+                        <li><strong>Large spill kit:</strong> For spills greater than 10ml</li>
+                        <li><strong>Mercury spill kit:</strong> For mercury-containing materials</li>
+                    </ul>
+                    
+                    <h3>Components of Biological Spill Kit</h3>
+                    <ul>
+                        <li>Absorbent materials</li>
+                        <li>Disinfectant (10% bleach solution)</li>
+                        <li>Personal protective equipment</li>
+                        <li>Disposal bags</li>
+                        <li>Forceps or tongs</li>
+                        <li>Instruction sheet</li>
+                    </ul>
+                    
+                    <h3>Spill Management Process</h3>
+                    <ol>
+                        <li><strong>Assess the situation:</strong> Determine spill size and type</li>
+                        <li><strong>Alert others:</strong> Warn people in the area</li>
+                        <li><strong>Don PPE:</strong> Put on appropriate protective equipment</li>
+                        <li><strong>Contain the spill:</strong> Prevent spread to other areas</li>
+                        <li><strong>Clean up:</strong> Use appropriate materials and techniques</li>
+                        <li><strong>Disinfect:</strong> Apply disinfectant to affected area</li>
+                        <li><strong>Dispose:</strong> Properly dispose of contaminated materials</li>
+                        <li><strong>Decontaminate:</strong> Clean and disinfect equipment</li>
+                        <li><strong>Document:</strong> Report incident according to facility policy</li>
+                    </ol>
+                    
+                    <button class="btn btn-primary" onclick="completeModule(3)">Mark as Complete</button>
+                `
+            },
+            4: {
+                title: "Needle Stick Injury (NSI)",
+                content: `
+                    <h2>💉 Needle Stick Injury Module</h2>
+                    <h3>What is Needle Stick Injury?</h3>
+                    <p>A needle stick injury is a percutaneous piercing wound typically set by a needle point, but possibly also by other sharp instruments or objects.</p>
+                    
+                    <h3>Common Causes</h3>
+                    <ul>
+                        <li>Recapping needles</li>
+                        <li>Improper disposal</li>
+                        <li>Overfilled sharps containers</li>
+                        <li>Passing instruments hand-to-hand</li>
+                        <li>Inadequate lighting</li>
+                        <li>Rushing or distraction</li>
+                    </ul>
+                    
+                    <h3>Immediate Response Measures</h3>
+                    <ol>
+                        <li><strong>Remain calm</strong></li>
+                        <li><strong>Allow bleeding:</strong> Gently squeeze to promote bleeding</li>
+                        <li><strong>Wash thoroughly:</strong> Use soap and water for 5 minutes</li>
+                        <li><strong>Apply antiseptic:</strong> Use alcohol or iodine-based solution</li>
+                        <li><strong>Cover wound:</strong> Apply clean bandage</li>
+                        <li><strong>Report immediately:</strong> Notify supervisor and occupational health</li>
+                        <li><strong>Seek medical evaluation:</strong> Get immediate medical assessment</li>
+                        <li><strong>Document incident:</strong> Complete incident report</li>
+                    </ol>
+                    
+                    <h3>Prevention Strategies</h3>
+                    <ul>
+                        <li>Never recap needles</li>
+                        <li>Use safety-engineered devices</li>
+                        <li>Dispose of sharps immediately</li>
+                        <li>Don't overfill sharps containers</li>
+                        <li>Use neutral zone for passing instruments</li>
+                        <li>Ensure adequate lighting</li>
+                        <li>Take time and avoid rushing</li>
+                    </ul>
+                    
+                    <h3>Safe Injection Practices</h3>
+                    <ul>
+                        <li>Use sterile, single-use needles and syringes</li>
+                        <li>Never reuse needles or syringes</li>
+                        <li>Use single-dose vials when possible</li>
+                        <li>Prepare injections in clean area</li>
+                        <li>Disinfect injection site</li>
+                        <li>Dispose of sharps immediately after use</li>
+                    </ul>
+                    
+                    <button class="btn btn-primary" onclick="completeModule(4)">Mark as Complete</button>
+                `
+            },
+            5: {
+                title: "Transmission-Based Precautions",
+                content: `
+                    <h2>🔒 Transmission-Based Precautions Module</h2>
+                    <h3>Definition</h3>
+                    <p>Transmission-based precautions are additional infection prevention measures used for patients known or suspected to be infected with pathogens that can be transmitted by specific routes.</p>
+                    
+                    <h3>Types of Transmission-Based Precautions</h3>
+                    
+                    <h4>1. Contact Precautions</h4>
+                    <ul>
+                        <li><strong>When used:</strong> Direct or indirect contact transmission</li>
+                        <li><strong>Examples:</strong> MRSA, VRE, C. difficile, scabies</li>
+                        <li><strong>PPE required:</strong> Gown and gloves for all patient contact</li>
+                        <li><strong>Patient placement:</strong> Private room preferred</li>
+                    </ul>
+                    
+                    <h4>2. Droplet Precautions</h4>
+                    <ul>
+                        <li><strong>When used:</strong> Large droplet transmission (>5 microns)</li>
+                        <li><strong>Examples:</strong> Influenza, pertussis, meningitis, pneumonia</li>
+                        <li><strong>PPE required:</strong> Surgical mask within 3 feet of patient</li>
+                        <li><strong>Patient placement:</strong> Private room or cohort with same organism</li>
+                    </ul>
+                    
+                    <h4>3. Airborne Precautions</h4>
+                    <ul>
+                        <li><strong>When used:</strong> Small particle transmission (<5 microns)</li>
+                        <li><strong>Examples:</strong> Tuberculosis, measles, varicella, COVID-19</li>
+                        <li><strong>PPE required:</strong> N95 respirator or higher level</li>
+                        <li><strong>Patient placement:</strong> Airborne infection isolation room (AIIR)</li>
+                    </ul>
+                    
+                    <h3>Key Differences</h3>
+                    <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+                        <tr style="background: #f8f9fa;">
+                            <th style="border: 1px solid #ddd; padding: 10px;">Precaution Type</th>
+                            <th style="border: 1px solid #ddd; padding: 10px;">Particle Size</th>
+                            <th style="border: 1px solid #ddd; padding: 10px;">Distance</th>
+                            <th style="border: 1px solid #ddd; padding: 10px;">Room Requirement</th>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #ddd; padding: 10px;">Contact</td>
+                            <td style="border: 1px solid #ddd; padding: 10px;">N/A</td>
+                            <td style="border: 1px solid #ddd; padding: 10px;">Direct contact</td>
+                            <td style="border: 1px solid #ddd; padding: 10px;">Private room preferred</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #ddd; padding: 10px;">Droplet</td>
+                            <td style="border: 1px solid #ddd; padding: 10px;">>5 microns</td>
+                            <td style="border: 1px solid #ddd; padding: 10px;">3 feet</td>
+                            <td style="border: 1px solid #ddd; padding: 10px;">Private room or cohort</td>
+                        </tr>
+                        <tr>
+                            <td style="border: 1px solid #ddd; padding: 10px;">Airborne</td>
+                            <td style="border: 1px solid #ddd; padding: 10px;"><5 microns</td>
+                            <td style="border: 1px solid #ddd; padding: 10px;">Unlimited</td>
+                            <td style="border: 1px solid #ddd; padding: 10px;">AIIR required</td>
+                        </tr>
+                    </table>
+                    
+                    <h3>Patient Transportation</h3>
+                    <ul>
+                        <li>Limit transport to essential purposes only</li>
+                        <li>Use appropriate PPE during transport</li>
+                        <li>Patient should wear surgical mask if possible</li>
+                        <li>Notify receiving department of precautions</li>
+                        <li>Clean and disinfect transport equipment</li>
+                    </ul>
+                    
+                    <button class="btn btn-primary" onclick="completeModule(5)">Mark as Complete</button>
+                `
+            },
+            6: {
+                title: "Respirator Fit Testing",
+                content: `
+                    <h2>✅ Respirator Fit Testing Module</h2>
+                    <h3>Purpose of Fit Testing</h3>
+                    <p>Fit testing ensures that a respirator forms an adequate seal with the wearer's face, providing the expected level of protection.</p>
+                    
+                    <h3>Types of Fit Tests</h3>
+                    
+                    <h4>1. Qualitative Fit Test (QLFT)</h4>
+                    <ul>
+                        <li><strong>Method:</strong> Pass/fail test based on wearer's subjective response</li>
+                        <li><strong>Test agents:</strong> Sweet (saccharin), bitter (Bitrex), or irritant smoke</li>
+                        <li><strong>Suitable for:</strong> Half-face respirators up to APF 10</li>
+                        <li><strong>Duration:</strong> Approximately 15-20 minutes</li>
+                    </ul>
+                    
+                    <h4>2. Quantitative Fit Test (QNFT)</h4>
+                    <ul>
+                        <li><strong>Method:</strong> Numerical measurement of leakage</li>
+                        <li><strong>Equipment:</strong> PortaCount or similar device</li>
+                        <li><strong>Suitable for:</strong> All types of respirators</li>
+                        <li><strong>Duration:</strong> Approximately 10-15 minutes</li>
+                    </ul>
+                    
+                    <h3>When Fit Testing is Required</h3>
+                    <ul>
+                        <li>Before initial use of respirator</li>
+                        <li>Annually thereafter</li>
+                        <li>When different respirator model is used</li>
+                        <li>After significant facial changes (weight loss/gain, dental work, facial surgery)</li>
+                        <li>When employee reports problems with respirator fit</li>
+                    </ul>
+                    
+                    <h3>Medical Assessment</h3>
+                    <p>Before fit testing, employees must complete a medical questionnaire to ensure they can safely wear a respirator.</p>
+                    
+                    <h3>Fit Test Exercises</h3>
+                    <ol>
+                        <li><strong>Normal breathing:</strong> Stand and breathe normally</li>
+                        <li><strong>Deep breathing:</strong> Take slow, deep breaths</li>
+                        <li><strong>Turn head side to side:</strong> Slowly turn head left and right</li>
+                        <li><strong>Move head up and down:</strong> Slowly move head up and down</li>
+                        <li><strong>Talking:</strong> Read passage or count aloud</li>
+                        <li><strong>Grimace:</strong> Smile or frown to test seal</li>
+                        <li><strong>Bending over:</strong> Bend at waist and touch toes</li>
+                        <li><strong>Normal breathing:</strong> Return to normal breathing</li>
+                    </ol>
+                    
+                    <h3>Pass/Fail Criteria</h3>
+                    <ul>
+                        <li><strong>QLFT:</strong> No detection of test agent during any exercise</li>
+                        <li><strong>QNFT:</strong> Fit factor ≥100 for half-face, ≥500 for full-face respirators</li>
+                    </ul>
+                    
+                    <button class="btn btn-primary" onclick="completeModule(6)">Mark as Complete</button>
+                `
+            },
+            7: {
+                title: "Powered Air Purifying Respirator (PAPR)",
+                content: `
+                    <h2>🎭 Powered Air Purifying Respirator Module</h2>
+                    <h3>What is PAPR?</h3>
+                    <p>A Powered Air Purifying Respirator (PAPR) is a type of respirator that uses a blower to force ambient air through air-purifying elements to the inlet covering.</p>
+                    
+                    <h3>Indications for PAPR Use</h3>
+                    <ul>
+                        <li>When fit testing for N95 respirator fails</li>
+                        <li>Facial hair that prevents proper seal</li>
+                        <li>Medical conditions preventing N95 use</li>
+                        <li>Extended duration procedures</li>
+                        <li>High-risk aerosol generating procedures</li>
+                        <li>Patient preference when medically appropriate</li>
+                    </ul>
+                    
+                    <h3>PAPR Components</h3>
+                    <ul>
+                        <li><strong>Blower unit:</strong> Battery-powered air pump</li>
+                        <li><strong>HEPA filter:</strong> High-efficiency particulate air filter</li>
+                        <li><strong>Breathing tube:</strong> Connects blower to headpiece</li>
+                        <li><strong>Headpiece:</strong> Hood, helmet, or tight-fitting facepiece</li>
+                        <li><strong>Battery:</strong> Rechargeable power source</li>
+                        <li><strong>Charger:</strong> For battery maintenance</li>
+                    </ul>
+                    
+                    <h3>Pre-Use Inspection</h3>
+                    <ol>
+                        <li>Check battery charge level</li>
+                        <li>Inspect HEPA filter condition</li>
+                        <li>Examine breathing tube for damage</li>
+                        <li>Check headpiece for tears or damage</li>
+                        <li>Verify all connections are secure</li>
+                        <li>Test airflow rate</li>
+                    </ol>
+                    
+                    <h3>Airflow Check Procedure</h3>
+                    <ol>
+                        <li>Turn on blower unit</li>
+                        <li>Check minimum airflow rate (6 CFM for tight-fitting, 4 CFM for loose-fitting)</li>
+                        <li>Listen for unusual sounds</li>
+                        <li>Feel for consistent airflow</li>
+                        <li>Check for air leaks</li>
+                    </ol>
+                    
+                    <h3>Donning Procedure</h3>
+                    <ol>
+                        <li>Perform hand hygiene</li>
+                        <li>Put on other PPE (gown, gloves)</li>
+                        <li>Turn on PAPR blower</li>
+                        <li>Put on headpiece</li>
+                        <li>Adjust for comfort and seal</li>
+                        <li>Verify positive pressure</li>
+                        <li>Perform user seal check</li>
+                    </ol>
+                    
+                    <h3>Doffing Procedure</h3>
+                    <ol>
+                        <li>Exit contaminated area</li>
+                        <li>Remove outer gloves</li>
+                        <li>Remove gown</li>
+                        <li>Perform hand hygiene</li>
+                        <li>Remove PAPR headpiece</li>
+                        <li>Turn off blower unit</li>
+                        <li>Remove inner gloves</li>
+                        <li>Perform final hand hygiene</li>
+                    </ol>
+                    
+                    <h3>Cleaning and Maintenance</h3>
+                    <ul>
+                        <li><strong>After each use:</strong> Clean and disinfect headpiece</li>
+                        <li><strong>Weekly:</strong> Clean blower unit exterior</li>
+                        <li><strong>Monthly:</strong> Replace HEPA filter</li>
+                        <li><strong>As needed:</strong> Replace breathing tube</li>
+                        <li><strong>Daily:</strong> Charge battery</li>
+                    </ul>
+                    
+                    <h3>Storage Requirements</h3>
+                    <ul>
+                        <li>Store in clean, dry area</li>
+                        <li>Protect from physical damage</li>
+                        <li>Maintain battery charge</li>
+                        <li>Keep spare filters available</li>
+                        <li>Document maintenance activities</li>
+                    </ul>
+                    
+                    <button class="btn btn-primary" onclick="completeModule(7)">Mark as Complete</button>
+                `
+            }
+        };
+
+        // Quiz data
+        const quizData = {
+            1: {
+                title: "Hand Hygiene Quiz",
+                questions: [
+                    {
+                        question: "How many moments of hand hygiene are there according to WHO guidelines?",
+                        options: ["3", "4", "5", "6"],
+                        correct: 2
+                    },
+                    {
+                        question: "What is the minimum duration for alcohol-based hand rub?",
+                        options: ["10-15 seconds", "20-30 seconds", "40-60 seconds", "1-2 minutes"],
+                        correct: 1
+                    },
+                    {
+                        question: "When should you use soap and water instead of alcohol-based hand rub?",
+                        options: ["Always", "When hands are visibly soiled", "Never", "Only before surgery"],
+                        correct: 1
+                    }
+                ]
+            },
+            2: {
+                title: "PPE Quiz",
+                questions: [
+                    {
+                        question: "What is the correct sequence for donning PPE?",
+                        options: ["Gloves, gown, mask, goggles", "Gown, mask, goggles, gloves", "Mask, gown, gloves, goggles", "Goggles, mask, gown, gloves"],
+                        correct: 1
+                    },
+                    {
+                        question: "Which part of the gown is considered contaminated?",
+                        options: ["Inside", "Ties", "Front", "Back"],
+                        correct: 2
+                    },
+                    {
+                        question: "When should gloves be removed during doffing?",
+                        options: ["First", "Second", "Third", "Last"],
+                        correct: 0
+                    }
+                ]
+            },
+            3: {
+                title: "Spill Kit Quiz",
+                questions: [
+                    {
+                        question: "What concentration of bleach is typically used for biological spill cleanup?",
+                        options: ["1%", "5%", "10%", "20%"],
+                        correct: 2
+                    },
+                    {
+                        question: "What should you do first when encountering a biological spill?",
+                        options: ["Clean it up immediately", "Assess the situation", "Call for help", "Put on PPE"],
+                        correct: 1
+                    },
+                    {
+                        question: "Large spill kits are used for spills greater than:",
+                        options: ["5ml", "10ml", "15ml", "20ml"],
+                        correct: 1
+                    }
+                ]
+            },
+            4: {
+                title: "Needle Stick Injury Quiz",
+                questions: [
+                    {
+                        question: "What should you do immediately after a needle stick injury?",
+                        options: ["Apply pressure to stop bleeding", "Allow bleeding and wash with soap", "Apply antiseptic", "Report to supervisor"],
+                        correct: 1
+                    },
+                    {
+                        question: "Which practice increases the risk of needle stick injury?",
+                        options: ["Using safety devices", "Immediate disposal", "Recapping needles", "Proper lighting"],
+                        correct: 2
+                    },
+                    {
+                        question: "How long should you wash the wound after a needle stick?",
+                        options: ["1 minute", "3 minutes", "5 minutes", "10 minutes"],
+                        correct: 2
+                    }
+                ]
+            },
+            5: {
+                title: "Transmission-Based Precautions Quiz",
+                questions: [
+                    {
+                        question: "Which precaution requires an airborne infection isolation room (AIIR)?",
+                        options: ["Contact", "Droplet", "Airborne", "Standard"],
+                        correct: 2
+                    },
+                    {
+                        question: "Droplet precautions are used for particles larger than:",
+                        options: ["1 micron", "3 microns", "5 microns", "10 microns"],
+                        correct: 2
+                    },
+                    {
+                        question: "Which organism requires contact precautions?",
+                        options: ["Influenza", "Tuberculosis", "MRSA", "Measles"],
+                        correct: 2
+                    }
+                ]
+            },
+            6: {
+                title: "Respirator Fit Testing Quiz",
+                questions: [
+                    {
+                        question: "How often should fit testing be performed?",
+                        options: ["Monthly", "Every 6 months", "Annually", "Every 2 years"],
+                        correct: 2
+                    },
+                    {
+                        question: "What is the minimum fit factor for a half-face respirator in QNFT?",
+                        options: ["50", "100", "200", "500"],
+                        correct: 1
+                    },
+                    {
+                        question: "Which type of fit test uses numerical measurements?",
+                        options: ["Qualitative", "Quantitative", "Both", "Neither"],
+                        correct: 1
+                    }
+                ]
+            },
+            7: {
+                title: "PAPR Quiz",
+                questions: [
+                    {
+                        question: "What is the minimum airflow rate for a tight-fitting PAPR?",
+                        options: ["4 CFM", "6 CFM", "8 CFM", "10 CFM"],
+                        correct: 1
+                    },
+                    {
+                        question: "When should PAPR filters be replaced?",
+                        options: ["Daily", "Weekly", "Monthly", "Annually"],
+                        correct: 2
+                    },
+                    {
+                        question: "What should you do before using a PAPR?",
+                        options: ["Check battery only", "Check airflow only", "Perform complete inspection", "Just turn it on"],
+                        correct: 2
+                    }
+                ]
+            }
+        };
+
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function() {
+            updateDashboard();
+            loadProgress();
+        });
+
+        // Load saved progress from localStorage
+        function loadProgress() {
+            const saved = localStorage.getItem('bicslProgress');
+            if (saved) {
+                const data = JSON.parse(saved);
+                moduleProgress = data.moduleProgress || moduleProgress;
+                earnedBadges = data.earnedBadges || [];
+                quizScores = data.quizScores || {};
+                
+                // Update UI
+                updateDashboard();
+                updateProgressBars();
+                updateBadges();
+            }
+        }
+
+        // Save progress to localStorage
+        function saveProgress() {
+            const data = {
+                moduleProgress,
+                earnedBadges,
+                quizScores
+            };
+            localStorage.setItem('bicslProgress', JSON.stringify(data));
+        }
+
+        // Update dashboard statistics
+        function updateDashboard() {
+            const completedModules = Object.values(moduleProgress).filter(p => p === 100).length;
+            const totalBadges = earnedBadges.length;
+            const overallProgress = Math.round(Object.values(moduleProgress).reduce((a, b) => a + b, 0) / 7);
+            
+            document.getElementById('completedModules').textContent = completedModules;
+            document.getElementById('earnedBadges').textContent = totalBadges;
+            document.getElementById('overallProgress').textContent = overallProgress + '%';
+        }
+
+        // Update progress bars
+        function updateProgressBars() {
+            for (let i = 1; i <= 7; i++) {
+                const progressBar = document.querySelector(`[data-progress="${i}"]`);
+                if (progressBar) {
+                    progressBar.style.width = moduleProgress[i] + '%';
+                }
+            }
+        }
+
+        // Update badge display
+        function updateBadges() {
+            earnedBadges.forEach(badge => {
+                const badgeElement = document.querySelector(`[data-badge="${badge}"]`);
+                if (badgeElement) {
+                    badgeElement.classList.remove('locked');
+                    badgeElement.classList.add('earned');
+                }
+            });
+        }
+
+        // Start module learning
+        function startModule(moduleId) {
+            const modal = document.getElementById('moduleModal');
+            const content = document.getElementById('modalContent');
+            
+            content.innerHTML = moduleContent[moduleId].content;
+            modal.style.display = 'block';
+        }
+
+        // Complete module
+        function completeModule(moduleId) {
+            moduleProgress[moduleId] = 100;
+            
+            // Award badges based on module completion
+            const badgeMap = {
+                1: 'foundation',
+                2: 'safety',
+                3: 'emergency',
+                4: 'protocol',
+                5: 'isolation',
+                6: 'certification',
+                7: 'advanced'
+            };
+            
+            const badge = badgeMap[moduleId];
+            if (badge && !earnedBadges.includes(badge)) {
+                earnedBadges.push(badge);
+                showBadgeEarned(badge);
+            }
+            
+            // Check for master badge
+            if (Object.values(moduleProgress).every(p => p === 100) && !earnedBadges.includes('master')) {
+                earnedBadges.push('master');
+                showBadgeEarned('master');
+            }
+            
+            updateDashboard();
+            updateProgressBars();
+            updateBadges();
+            saveProgress();
+            closeModal();
+        }
+
+        // Show badge earned animation
+        function showBadgeEarned(badgeType) {
+            const badgeElement = document.querySelector(`[data-badge="${badgeType}"]`);
+            if (badgeElement) {
+                badgeElement.classList.add('badge-earned-animation');
+                setTimeout(() => {
+                    badgeElement.classList.remove('badge-earned-animation');
+                }, 1000);
+            }
+            
+            // Show notification
+            alert(`🏆 Congratulations! You've earned the ${badgeType.charAt(0).toUpperCase() + badgeType.slice(1)} badge!`);
+        }
+
+        // Start quiz
+        function startQuiz(moduleId) {
+            const modal = document.getElementById('quizModal');
+            const content = document.getElementById('quizContent');
+            const quiz = quizData[moduleId];
+            
+            let html = `<h2>${quiz.title}</h2>`;
+            
+            quiz.questions.forEach((q, index) => {
+                html += `
+                    <div class="quiz-question">
+                        <h4>Question ${index + 1}: ${q.question}</h4>
+                        <ul class="quiz-options">
+                            ${q.options.map((option, optIndex) => 
+                                `<li onclick="selectOption(${index}, ${optIndex})" data-question="${index}" data-option="${optIndex}">${option}</li>`
+                            ).join('')}
+                        </ul>
+                    </div>
+                `;
+            });
+            
+            html += `<button class="btn btn-primary" onclick="submitQuiz(${moduleId})">Submit Quiz</button>`;
+            
+            content.innerHTML = html;
+            modal.style.display = 'block';
+        }
+
+        // Select quiz option
+        function selectOption(questionIndex, optionIndex) {
+            // Remove previous selections for this question
+            document.querySelectorAll(`[data-question="${questionIndex}"]`).forEach(el => {
+                el.classList.remove('selected');
+            });
+            
+            // Add selection to clicked option
+            document.querySelector(`[data-question="${questionIndex}"][data-option="${optionIndex}"]`).classList.add('selected');
+        }
+
+        // Submit quiz
+        function submitQuiz(moduleId) {
+            const quiz = quizData[moduleId];
+            let score = 0;
+            let answers = [];
+            
+            quiz.questions.forEach((q, index) => {
+                const selected = document.querySelector(`[data-question="${index}"].selected`);
+                if (selected) {
+                    const selectedOption = parseInt(selected.getAttribute('data-option'));
+                    answers.push(selectedOption);
+                    if (selectedOption === q.correct) {
+                        score++;
+                    }
+                } else {
+                    answers.push(-1);
+                }
+            });
+            
+            const percentage = Math.round((score / quiz.questions.length) * 100);
+            quizScores[moduleId] = percentage;
+            
+            let resultMessage = `Quiz completed! Score: ${score}/${quiz.questions.length} (${percentage}%)`;
+            
+            if (percentage >= 80) {
+                resultMessage += "\n🎉 Excellent work! You've mastered this module.";
+                if (moduleProgress[moduleId] < 50) {
+                    moduleProgress[moduleId] = 50;
+                }
+            } else if (percentage >= 60) {
+                resultMessage += "\n👍 Good job! Consider reviewing the material for better understanding.";
+                if (moduleProgress[moduleId] < 25) {
+                    moduleProgress[moduleId] = 25;
+                }
+            } else {
+                resultMessage += "\n📚 Please review the module content and try again.";
+            }
+            
+            alert(resultMessage);
+            
+            updateDashboard();
+            updateProgressBars();
+            saveProgress();
+            closeQuizModal();
+        }
+
+        // View certificate
+        function viewCertificate(moduleId) {
+            if (moduleProgress[moduleId] < 100) {
+                alert("Please complete the module first to view your certificate.");
+                return;
+            }
+            
+            const modal = document.getElementById('certificateModal');
+            const content = document.getElementById('certificateContent');
+            const moduleTitle = moduleContent[moduleId].title;
+            
+            content.innerHTML = `
+                <div class="certificate">
+                    <h2>🏆 Certificate of Completion</h2>
+                    <div class="certificate-content">
+                        <p>This is to certify that</p>
+                        <h3 style="color: #2E8B57; margin: 20px 0;">Healthcare Professional</h3>
+                        <p>has successfully completed the</p>
+                        <h3 style="color: #2E8B57; margin: 20px 0;">${moduleTitle}</h3>
+                        <p>module of the Basic Infection Control Skills License (BICSL) program</p>
+                        <p>as part of the Ministry of Health, Saudi Arabia training requirements.</p>
+                        <p><strong>Date of Completion:</strong> ${new Date().toLocaleDateString()}</p>
+                        <p><strong>Valid for:</strong> 2 years from date of issue</p>
+                    </div>
+                    <div class="certificate-signature">
+                        <div>
+                            <p><strong>Dr. Khalid H. Al Enazi</strong></p>
+                            <p>Director-General, GDIPC</p>
+                        </div>
+                        <div>
+                            <p><strong>Ministry of Health</strong></p>
+                            <p>Kingdom of Saudi Arabia</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn btn-primary" onclick="printCertificate()">Print Certificate</button>
+            `;
+            
+            modal.style.display = 'block';
+        }
+
+        // Print certificate
+        function printCertificate() {
+            window.print();
+        }
+
+        // Show all quizzes
+        function showAllQuizzes() {
+            alert("Quiz overview:\n\n" + 
+                  "Module 1: Hand Hygiene - " + (quizScores[1] ? quizScores[1] + "%" : "Not taken") + "\n" +
+                  "Module 2: PPE - " + (quizScores[2] ? quizScores[2] + "%" : "Not taken") + "\n" +
+                  "Module 3: Spill Kit - " + (quizScores[3] ? quizScores[3] + "%" : "Not taken") + "\n" +
+                  "Module 4: NSI - " + (quizScores[4] ? quizScores[4] + "%" : "Not taken") + "\n" +
+                  "Module 5: Precautions - " + (quizScores[5] ? quizScores[5] + "%" : "Not taken") + "\n" +
+                  "Module 6: Fit Testing - " + (quizScores[6] ? quizScores[6] + "%" : "Not taken") + "\n" +
+                  "Module 7: PAPR - " + (quizScores[7] ? quizScores[7] + "%" : "Not taken"));
+        }
+
+        // Start simulation
+        function startSimulation() {
+            alert("🎮 Interactive simulations coming soon! These will include:\n\n" +
+                  "• Virtual hand hygiene practice\n" +
+                  "• PPE donning/doffing simulation\n" +
+                  "• Spill cleanup scenarios\n" +
+                  "• Needle stick response training\n" +
+                  "• Isolation procedure practice");
+        }
+
+        // Start final exam
+        function startFinalExam() {
+            const completedModules = Object.values(moduleProgress).filter(p => p === 100).length;
+            if (completedModules < 7) {
+                alert("Please complete all 7 modules before taking the final certification exam.");
+                return;
+            }
+            
+            alert("🏆 Final BICSL Certification Exam\n\n" +
+                  "This comprehensive exam covers all 7 modules and consists of:\n" +
+                  "• 50 multiple choice questions\n" +
+                  "• Practical skill demonstrations\n" +
+                  "• Case study analysis\n\n" +
+                  "Passing score: 80%\n" +
+                  "Time limit: 2 hours\n\n" +
+                  "Contact your facility's BICSL coordinator to schedule your exam.");
+        }
+
+        // Modal functions
+        function closeModal() {
+            document.getElementById('moduleModal').style.display = 'none';
+        }
+
+        function closeQuizModal() {
+            document.getElementById('quizModal').style.display = 'none';
+        }
+
+        function closeCertificateModal() {
+            document.getElementById('certificateModal').style.display = 'none';
+        }
+
+        // Close modals when clicking outside
+        window.onclick = function(event) {
+            const modals = ['moduleModal', 'quizModal', 'certificateModal'];
+            modals.forEach(modalId => {
+                const modal = document.getElementById(modalId);
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        }
+
+        // Add some demo progress for demonstration
+        setTimeout(() => {
+            if (Object.values(moduleProgress).every(p => p === 0)) {
+                // Add some sample progress for demo
+                moduleProgress[1] = 25;
+                moduleProgress[2] = 50;
+                updateDashboard();
+                updateProgressBars();
+                saveProgress();
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
